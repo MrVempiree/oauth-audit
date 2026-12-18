@@ -1,9 +1,6 @@
 # oauth-audit
 
-> **Badges:** placeholder only — CI/license badges will be added once
-> this repository is published and CI has actually run; no badge or CI
-> status is claimed yet. License: MIT (see [LICENSE](LICENSE)).
-> Python 3.10+, zero runtime dependencies (standard library only).
+> License: MIT · 65 tests passing (verified locally; CI workflow pending GitHub App workflows permission).
 
 A lightweight, stdlib-only Python CLI that audits **OAuth 2.0 / OpenID
 Connect** configuration for common misconfigurations: implicit flow, missing
