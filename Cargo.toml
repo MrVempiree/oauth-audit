@@ -1,0 +1,9 @@
+[package]
+name = "oauth-audit"
+version = "0.1.0"
+edition = "2021"
+description = "Offline OAuth 2.0 / OpenID Connect configuration auditor — authorization-request and discovery-document checks with RFC-referenced fixes."
+license = "MIT"
+authors = ["Lavish Gangwar"]
+
+[dependencies]
